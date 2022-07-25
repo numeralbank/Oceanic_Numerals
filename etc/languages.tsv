@@ -2,7 +2,7 @@ ID	Name	NameInSource	Sources	Glottocode
 TirAt	TiraxAtchin	Tirax Atchin		maee1241
 Bakru	Bakru	Bakru		maee1241
 MalBay	MaluaBay	Batarxopu Benut		malu1245
-		Batarxopu Lembilmbil		
+Lembilmbil	Lembilmbil	Batarxopu Lembilmbil		malu1245
 SuruRab	SuruRabwanga-Mwerani	Eastern Suru Mwerani_Vanransini		suru1259
 Markam		Markam		
 Ulpea		Ulpead		
@@ -13,7 +13,7 @@ Nikaura	LewoNikaura	Lewo_Nikaura village		lewo1242
 Hano	Hano	Hano_Atanbwalo		hano1246
 Wansa	WansaRaga	Wansa_Raga		hano1246
 Namakura	Namakura	Namakura-Sangava		nama1268
-		Namaram_Catholic mission
+NamCath	NamaramCatholic	Namaram_Catholic mission		apma1240
 SuruKav	SuruKavian	Namaram_Suru Kavian		suru1260
 SuruNar	NaruwaSuru	Naruwa_Suru Mwerani		suru1259
 Jericho	Jericho	Njav Jericho		nort3230
@@ -28,7 +28,7 @@ SaHen	SaStHenri	Saa_St Henri		saaa1241
 SaWan	SaWanur		Saa_Wanur		saaa1241
 Seke	Seke	Ske		seke1241
 Sowa	Sowa	Sowa		sowa1244
-		Suru Bo_Tanbok		
+SuruTan	SuruBoTanbok	Suru Bo_Tanbok		apma1240
 SuruLev	SuruLevujusap	Suru Mwerani_Levujusap		suru1259
 SuruWat	SuruWaterfall	Suru Mwerani_Waterfall		suru1259
 TirOr	TiraxOrap	Tirax Orap		maee1241
