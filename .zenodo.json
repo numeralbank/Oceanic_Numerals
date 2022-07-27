@@ -1,0 +1,41 @@
+{
+    "title": "Oceanic Numerals",
+    "access_right": "open",
+    "keywords": [
+        "cldf:Wordlist",
+        "linguistics"
+    ],
+    "creators": [
+        {
+            "name": "K. Mamta"
+        },
+        {
+            "name": "Tieku Appiah Enock"
+        },
+        {
+            "name": "Mary Walworth"
+        },
+        {
+            "name": "Ezequiel Koile"
+        }
+    ],
+    "contributors": [
+        {
+            "name": "Carlos Barrientos Ugarte",
+            "type": "Other"
+        },
+        {
+            "name": "Johann-Mattis List",
+            "type": "Other"
+        }
+    ],
+    "communities": [
+        {
+            "identifier": "lexibank"
+        }
+    ],
+    "upload_type": "dataset",
+    "license": {
+        "id": "CC-BY-4.0"
+    }
+}

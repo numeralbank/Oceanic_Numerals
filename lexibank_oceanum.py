@@ -50,19 +50,21 @@ class Dataset(BaseDataset):
             )
         args.log.info("added concepts")
 
+        print(concepts)
+
 
         languages = args.writer.add_languages(lookup_factory="NameInSource")
         args.log.info("added languages")
         errors = set()
 
-        print(languages)
+        #print(languages)
         
         for row in self.raw_dir.read_csv("data.tsv", delimiter="\t", dicts=True):
             if row["Concept"] and row["Value"]:
                 if row["Language"] not in languages:
-                    errors.add("language", row["Language"])
+                    errors.add(("language", row["Language"]))
                 elif row["Concept"] not in concepts:
-                    errors.add("concept", row["Concept"])
+                    errors.add(("concept", row["Concept"]))
                 else: 
                     args.writer.add_forms_from_value(
                         Language_ID = languages[row["Language"]], 
