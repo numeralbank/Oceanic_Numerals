@@ -1,7 +1,13 @@
-@book{huaolelo2003vocabulary
+@book{huaolelo2003vocabulary,
 title{MAMAKA KAIAO: A MODERN HAWAIIAN VOCABULARY},
 author{Huaolelo,Kōmike},
 year{2003}],
-publisher{University of Hawaii Press}
+publisher{University of Hawaii Press},
 }
 
+@dictionary{Pukui1986,
+title{Hawaiian Dictionary: Hawaiian-English, English-Hawaiian}
+author{Pukui, Kawena Mary and Elbert, H. Samuel},
+publisher{University of Hawai'i Press},
+}
+ 
