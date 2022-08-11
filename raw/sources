@@ -1,36 +1,145 @@
-@book{huaolelo2003vocabulary,
-title{MAMAKA KAIAO: A MODERN HAWAIIAN VOCABULARY},
-author{Huaolelo,Kōmike},
-year{2003}],
-publisher{University of Hawaii Press},
+@book={Charpentier1982,
+	author={Charpentier, Jean-Michel Peeters},
+	year={1982},
+	title={Atlas linguistique du Sud-Malakula (Vanuatu)},
+	publisher={SELAF},
 }
 
-@dictionary{Pukui1986,
-title{Hawaiian Dictionary: Hawaiian-English, English-Hawaiian}
-author{Pukui, Kawena Mary and Elbert, H. Samuel},
-publisher{University of Hawai'i Press},
-}
- 
-@dictionary{Lynch2001JL2-anejom-dic,
-title{An image file of the Anejom̃ dictionary},
-author{Lynch, John and Tepahae, Philip},
-publisher{Pacific Linguistics},
+@book{Islands1908,
+	author={Islands, Gambier},
+	year={1908},
+	publisher={Braine-le-Comte},
 }
 
-@grammar,dictionary{Moyle2011,
-title{Takuu grammar and dictionary: A Polynesian language of the South Pacific},
-author{Moyle,Richard},
-publisher{Pacific Linguistics},
-}
 
-@dictionary{Buse1996,
-title{Cook Islands Maori dictionary with English-Cook Islands Maori finderlist},
-author{Buse, Jasper
-publisher{Pacific Linguistics},
+@dictionary={Tregear1899,
+	author={Tregear, Edward},
+	year={1899},
+	title={A dictionary of Mangareva (or Gambier Islands)},
+	publisher={Alpha Edition }
 }
 
 @dictionary{Stimsonnd,
-title{A Dictionary of the Ra’ivavaean Dialect of the Polynesian Language},
-author{Stimson, J. Frank},
-publisher{Peabody Museum},
+	author{Stimson, J. Frank},
+	year={nd},
+	title={A Dictionary of the Ra’ivavaean Dialect of the Polynesian Language},
+	publisher={Peabody Museum},
+}
+
+@book{Nehrbass2012,
+	author={Nehrbass, Kenneth},
+	year={2012},
+	title={A Comprehensive Comparison of Lexemes in the Major Languages of Tanna, Vanuatu},
+	publisher={SIL International}
+}
+
+@book{Churchill1912,
+	author={Churchill, William},
+	year={1912},
+	title={Easter island: the Rapanui speech and the peopling of the southeast polynesia},
+	publisher={Carnegie institution of Washington},
+}
+
+@dictionary{campel1984,
+	author={Campel, Author},
+	year{1984}
+	title={Futuna-Aniwa dictionary, with grammatical introduction },
+	publisher={Dept. of Linguistics, Research School of Pacific Studies, Australian National University}
+}
+
+@book{Dougherty1983,
+	author={Dougherty, Janet W. D.},
+	year={1983},
+	title={West Futuna-Aniwa: An Introduction to a Polynesian Outlier Language},
+	publisher={University of California Press},
+	volume={102},
+}
+
+@dictionary{Rensch1986,
+	author={Rensch,Karl H. },
+	year={1986},
+	title={Tikision alio Fakafutuna-Fakafalani dictionary},
+	publisher={Department of Linguistics Research School of Pacific Studies, The Australian National University}
+}
+
+
+@book{DikepaANDLeiber1974,
+	author={Dikepa, Kalio H. AND Micheal, Leiber D.},
+	year={1974},
+	title={Kapingamarangi Lexicon (Pali Language Texts : Polynesia)},
+	publisher={Univ of Hawaii Press}
+}
+
+@book{Elber1948,
+	author={Elbert, Samuel H.},
+	year{1948},
+	title={Grammar and comparative study of the language of Kapingamarangi, texts, and word lists},
+	publisher={Washington},
+}
+
+@dictionary{Clark1998,
+	author={Clark, Ross},
+	year={1998},
+	title={A dictionary ofthe Mele language (Atara [mere), Vanuatu},
+	publisher={Pacific Linguistics},
+	volumn={149},
+	series={C}
+}
+
+@book{Biggs1921,
+	author={Biggs, Bruce},
+	year={1921},
+	title={}
+	publisher={Auckland : Linguistic Society of New Zealand, 1975}
+}
+
+
+@dictionary{Firth1988,
+	author={Firth, Raymond},
+	year{1988}
+	title={Tikopia-English Dictionary. Taranga Fakatikopia ma Taranga Fakainglisi},
+	publisher={The Journal of the Polynesian Society},
+}
+
+@book{lanyon-orgill1944
+	author={Lanyon-Orgill, Peter A.},
+	year={1944}
+	title={A Study of the Leuangiua Language},
+	publisher={See Description}
+}
+
+@dictionary{lynch2001,
+	author={Lynch, John & Tepahae, Philip},
+	year={2001}
+	title={Anejom dictionary: Diksonari blong Anejom: nitasviitai a nijitas antas Anejom},
+	publisher={Pacific Linguistics, Research School of Pacific and Asian Studies, Australian National University},
+}
+
+
+
+@dictionary{Pukui1986,
+	author{Pukui, Kawena Mary and Elbert, H. Samuel},
+	year={1986},
+	title{Hawaiian Dictionary: Hawaiian-English, English-Hawaiian},
+	publisher{University of Hawai'i Press},
+}
+
+@book{huaolelo2003,
+	author{Huaolelo,Kōmike},
+	year{2003}],
+	title={Mamaka Kaiao: A modern Hawaiian vocabulary},
+	publisher={University of Hawaii Press},
+}
+
+@grammarANDdictionary{Moyle2011,
+	author{Moyle,Richard},
+	year={2011},
+	title{Takuu grammar and dictionary: A Polynesian language of the South Pacific},
+	publisher{Pacific Linguistics},
+}
+
+@dictionary{BuseANDTaringa1996,
+	author={Buse, Jasper AND Taringa, Raututi},
+	title={Cook Islands Maori dictionary with English-Cook Islands Maori finderlist},
+	publisher={Pacific Linguistics},
 }
