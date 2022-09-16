@@ -151,30 +151,30 @@
 	publisher	=	{Pacific Linguistics},
 }
 
-@book{Macdonald1889,
-	author	=	{Macdonald, Donald}
-	year	=	{1889}
-	title	=	{South Sea languages, a series of studies on the languages of the New Hebrides and other South Sea Islands}
+@book{macdonald1889,
+	author	=	{Macdonald, Donald},
+	year	=	{1889},
+	title	=	{South Sea languages, a series of studies on the languages of the New Hebrides and other South Sea Islands},
 	publisher	=	{Melbourne, Edgerton}
 }
 
 
-@book{Biggs1975,
-	author	=	{Biggs, Bruce}
-	year	=	{1975}
-	title	=	{A Mele-Fila Vocabulary}
+@book{biggs1975,
+	author	=	{Biggs, Bruce},
+	year	=	{1975},
+	title	=	{A Mele-Fila Vocabulary},
 	publsher	=	{Linguistic Society of New Zealand}
 
-@dictionary{Ramík2013,
-	author	=	{Ramík, Domink Maximilián}
-	year	=	{2013}
-	title	=	{dictionnaire futunien}
+@book{ramik2013,
+	author	=	{Ramík, Domink Maximilián},
+	year	=	{2013},
+	title	=	{Dictionnaire futunien},
 	publisher	=	{nd}
 }
 
-@book{Capell1962,
-	author	=	{Capell, Author}
-	year	=	{1962}
-	title	=	{The Polynesian language of Mae_Emwae, New Hebrides }
+@book{capell1962,
+	author	=	{Capell, Arthur},
+	year	=	{1962},
+	title	=	{The Polynesian language of Mae_Emwae, New Hebrides},
 	publisher	=	{Linguistic Society of New Zealand}
 }
