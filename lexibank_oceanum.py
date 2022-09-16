@@ -22,15 +22,15 @@ class CustomLanguage(Language):
     NameInSource = attr.ib(default=None)
     # Sources = attr.ib(default=None)
 
-@attr.s
-class CustomConcept(Concept):
-    Number = attr.ib(default=None)
+#@attr.s
+#class CustomConcept(Concept):
+    #Number = attr.ib(default=None)
 
 
 class Dataset(BaseDataset):
     dir = pathlib.Path(__file__).parent
     id = "oceanum"
-    concept_class = CustomConcept
+    #concept_class = CustomConcept
     #lexeme_class = CustomLexeme
     language_class = CustomLanguage
 
