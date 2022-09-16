@@ -1,59 +1,54 @@
-ID,Name,Glottocode,Glottolog_Name,ISO639P3code,Macroarea,Latitude,Longitude,Family,NameInSource,Sources
-TirAt,TiraxAtchin,maee1241,Tirax,mme,Papunesia,-15.9914,167.288,Austronesian,Tirax Atchin,
-Bakru,Bakru,maee1241,Tirax,mme,Papunesia,-15.9914,167.288,Austronesian,Bakru,
-MalBay,MaluaBay,malu1245,Malua Bay,mll,Papunesia,-15.9813,167.208,Austronesian,Batarxopu Benut,
-Lembilmbil,Lembilmbil,malu1245,Malua Bay,mll,Papunesia,-15.9813,167.208,Austronesian,Batarxopu Lembilmbil,
-SuruRab,SuruRabwanga-Mwerani,suru1259,Suru Rabwanga-Mwerani,,Papunesia,,,Austronesian,Eastern Suru Mwerani_Vanransini,
-Markam,Markam,katb1237,Avava,tmb,Papunesia,-16.2701,167.484,Austronesian,Markam,
-Mate,LewoMate,lewo1242,Lewo,lww,Papunesia,-16.7612,168.334,Austronesian,Lewo-Mate village,
-Lamenu,Lamenu,lame1260,Lamenu,lmu,Papunesia,-16.6098,168.171,Austronesian,Lamen Bay,
-Hano,Hano,hano1246,Hano,lml,Papunesia,-15.5432,168.167,Austronesian,Hano_Atanbwalo,
-Wansa,WansaRaga,hano1246,Hano,lml,Papunesia,-15.5432,168.167,Austronesian,Wansa_Raga,
-NamCath,NamaramCatholic,apma1240,Apma,app,Papunesia,-15.8559,168.189,Austronesian,Namaram_Catholic mission,
-SuruKav,SuruKavian,suru1260,Suru Kavian,,Papunesia,,,Austronesian,Namaram_Suru Kavian,
-SuruNar,NaruwaSuru,suru1259,Suru Rabwanga-Mwerani,,Papunesia,,,Austronesian,Naruwa_Suru Mwerani,
-Jericho,Jericho,nort3230,North Coast Malakula,,,,,Austronesian,Njav Jericho,
-Siviti,Siviti,nort3230,North Coast Malakula,,,,,Austronesian,Njav Siviti Tanmililiv 2,
-SaRang,SaRangusuksu,saaa1241,Sa,sax,Papunesia,-15.9534,168.228,Austronesian,Saa_Rangusuksu-Saa_Baie Barrier,
-SaBun,SaBunlap,saaa1241,Sa,sax,Papunesia,-15.9534,168.228,Austronesian,Saa_Bunlap,
-SaLon,SaLondar,saaa1241,Sa,sax,Papunesia,-15.9534,168.228,Austronesian,Saa_Londar,
-SaPan,SaPangi,saaa1241,Sa,sax,Papunesia,-15.9534,168.228,Austronesian,Saa_Pangi,
-SaPoin,SaPointcross,saaa1241,Sa,sax,Papunesia,-15.9534,168.228,Austronesian,Saa_Pointcross,
-SaRanw,SaRanwas,saaa1241,Sa,sax,Papunesia,-15.9534,168.228,Austronesian,Saa_Ranwas,
-SaHen,SaStHenri,saaa1241,Sa,sax,Papunesia,-15.9534,168.228,Austronesian,Saa_St Henri,
-SaWan,SaWanur,saaa1241,Sa,sax,Papunesia,-15.9534,168.228,Austronesian,Saa_Wanur,
-Seke,Seke,seke1241,Seke (Vanuatu),ske,Papunesia,-15.8839,168.197,Austronesian,Ske,
-Sowa,Sowa,sowa1244,Sowa,sww,Papunesia,-15.82653,168.18653,Austronesian,Sowa,
-SuruTan,SuruBoTanbok,apma1240,Apma,app,Papunesia,-15.8559,168.189,Austronesian,Suru Bo_Tanbok,
-SuruLev,SuruLevujusap,suru1259,Suru Rabwanga-Mwerani,,Papunesia,,,Austronesian,Suru Mwerani_Levujusap,
-SuruWat,SuruWaterfall,suru1259,Suru Rabwanga-Mwerani,,Papunesia,,,Austronesian,Suru Mwerani_Waterfall,
-TirOr,TiraxOrap,maee1241,Tirax,mme,Papunesia,-15.9914,167.288,Austronesian,Tirax Orap,
-TirOl,TiraxOlam,maee1241,Tirax,mme,Papunesia,-15.9914,167.288,Austronesian,Tirax Olam,
-LamLew,LamenuLewo,lame1259,Lamenu-Lewo,,,,,Austronesian,Lamen bay,
-Ngevin,Ngevin,lame1259,Lamenu-Lewo,,,,,Austronesian,Ngevin,
-Jakena,Jakena,lame1259,Lamenu-Lewo,,,,,Austronesian,Jakena,
-Lepa,Lepa,lame1259,Lamenu-Lewo,,,,,Austronesian,Lepa,
-Lopalis,Lopalis,lame1259,Lamenu-Lewo,,,,,Austronesian,Lopalis,
-Lopika,Lopika,lame1259,Lamenu-Lewo,,,,,Austronesian,Lopika,
-Maparahu,Maparahu,lame1259,Lamenu-Lewo,,,,,Austronesian,Maparahu,
-MateWan,MateWan,lame1259,Lamenu-Lewo,,,,,Austronesian,Mate Wan,
-Mangalava,MaŋgalavaBieria,bier1246,Bieria,brj,Papunesia,-16.7867,168.232,Austronesian,Maŋgalava,
-Miapika,Miapika,lame1259,Lamenu-Lewo,,,,,Austronesian,Miapika,
-Morju,Morju,lame1259,Lamenu-Lewo,,,,,Austronesian,Morju,
-Nalema,Nalema,lame1259,Lamenu-Lewo,,,,,Austronesian,Nalema,
-Niku,Niku,lame1259,Lamenu-Lewo,,,,,Austronesian,Niku,
-Nivenuhe,Nivenuhe,lame1259,Lamenu-Lewo,,,,,Austronesian,Nivenuhe,
-Nouvi,Nouvi,lame1259,Lamenu-Lewo,,,,,Austronesian,Nouvi,
-Nulnesa,Nulnesa,lame1259,Lamenu-Lewo,,,,,Austronesian,Nulnesa,
-Oreao,OreaoBieria,bier1246,Bieria,brj,Papunesia,-16.7867,168.232,Austronesian,Oreao,
-RedSton,RedStoneTasiko,tasi1237,Tasiko,,Papunesia,,,Austronesian,Red Stone,
-Sara,SaraBieria,bier1246,Bieria,brj,Papunesia,-16.7867,168.232,Austronesian,Sara,
-Tamalia,Tamalia,lame1259,Lamenu-Lewo,,,,,Austronesian,Tamalia,
-Taolia,Taolia,lame1259,Lamenu-Lewo,,,,,Austronesian,Taolia,
-Vilakara,VilakaraTasiko,tasi1237,Tasiko,,Papunesia,,,Austronesian,vilakara,
-Votlo,VotloBieria,bier1246,Bieria,brj,Papunesia,-16.7867,168.232,Austronesian,Votlo,
-Aneityum,Aneityum,anei1239,Aneityum,aty,Papunesia,-20.1864,169.825,Austronesian,Anejom,
-Takuu,Takuu,taku1257,Takuu,nho,Papunesia,-4.773094,157.032085,Austronesian,Takuu,
-Raro,Southern Cook Island Maori,raro1241,Southern Cook Island Maori,rar,Papunesia,-21.23,-159.78,Austronesian,Cook Island-Maori,
-Hawaiian,Hawaiian,hawa1245,Hawaiian,haw,Papunesia,19.6297,-155.43,Austronesian,Hawaiian,
-Raivavae,Raivavae,raiv1237,Raivavae,,Papunesia,,,Austronesian,Ra'ivavae,
+ID,Name,Glottocode,Glottolog_Name,ISO639P3code,Macroarea,Latitude,Longitude,Family,NameInSource
+TirAt,TiraxAtchin,maee1241,Tirax,mme,Papunesia,-15.9914,167.288,Austronesian,Tirax Atchin
+Bakru,Bakru,maee1241,Tirax,mme,Papunesia,-15.9914,167.288,Austronesian,Bakru
+MalBay,MaluaBay,malu1245,Malua Bay,mll,Papunesia,-15.9813,167.208,Austronesian,Batarxopu Benut
+Lembilmbil,Lembilmbil,malu1245,Malua Bay,mll,Papunesia,-15.9813,167.208,Austronesian,Batarxopu Lembilmbil
+SuruRab,SuruRabwanga-Mwerani,suru1259,Suru Rabwanga-Mwerani,,Papunesia,,,Austronesian,Eastern Suru Mwerani_Vanransini
+Markam,Markam,katb1237,Avava,tmb,Papunesia,-16.2701,167.484,Austronesian,Markam
+Mate,LewoMate,lewo1242,Lewo,lww,Papunesia,-16.7612,168.334,Austronesian,Lewo-Mate village
+Lamenu,Lamenu,lame1260,Lamenu,lmu,Papunesia,-16.6098,168.171,Austronesian,Lamen Bay
+Hano,Hano,hano1246,Hano,lml,Papunesia,-15.5432,168.167,Austronesian,Hano_Atanbwalo
+Wansa,WansaRaga,hano1246,Hano,lml,Papunesia,-15.5432,168.167,Austronesian,Wansa_Raga
+NamCath,NamaramCatholic,apma1240,Apma,app,Papunesia,-15.8559,168.189,Austronesian,Namaram_Catholic mission
+SuruKav,SuruKavian,suru1260,Suru Kavian,,Papunesia,,,Austronesian,Namaram_Suru Kavian
+SuruNar,NaruwaSuru,suru1259,Suru Rabwanga-Mwerani,,Papunesia,,,Austronesian,Naruwa_Suru Mwerani
+Jericho,Jericho,nort3230,North Coast Malakula,,,,,Austronesian,Njav Jericho
+Siviti,Siviti,nort3230,North Coast Malakula,,,,,Austronesian,Njav Siviti Tanmililiv 2
+SaBun,SaBunlap,saaa1241,Sa,sax,Papunesia,-15.9534,168.228,Austronesian,Saa_Bunlap
+SaLon,SaLondar,saaa1241,Sa,sax,Papunesia,-15.9534,168.228,Austronesian,Saa_Londar
+SaPan,SaPangi,saaa1241,Sa,sax,Papunesia,-15.9534,168.228,Austronesian,Saa_Pangi
+SaPoin,SaPointcross,saaa1241,Sa,sax,Papunesia,-15.9534,168.228,Austronesian,Saa_Pointcross
+SaRanw,SaRanwas,saaa1241,Sa,sax,Papunesia,-15.9534,168.228,Austronesian,Saa_Ranwas
+SaHen,SaStHenri,saaa1241,Sa,sax,Papunesia,-15.9534,168.228,Austronesian,Saa_St Henri
+SaWan,SaWanur,saaa1241,Sa,sax,Papunesia,-15.9534,168.228,Austronesian,Saa_Wanur
+Seke,Seke,seke1241,Seke (Vanuatu),ske,Papunesia,-15.8839,168.197,Austronesian,Ske
+Sowa,Sowa,sowa1244,Sowa,sww,Papunesia,-15.82653,168.18653,Austronesian,Sowa
+SuruTan,SuruBoTanbok,apma1240,Apma,app,Papunesia,-15.8559,168.189,Austronesian,Suru Bo_Tanbok
+SuruLev,SuruLevujusap,suru1259,Suru Rabwanga-Mwerani,,Papunesia,,,Austronesian,Suru Mwerani_Levujusap
+SuruWat,SuruWaterfall,suru1259,Suru Rabwanga-Mwerani,,Papunesia,,,Austronesian,Suru Mwerani_Waterfall
+TirOr,TiraxOrap,maee1241,Tirax,mme,Papunesia,-15.9914,167.288,Austronesian,Tirax Orap
+Ngevin,Ngevin,lame1259,Lamenu-Lewo,,,,,Austronesian,Ngevin
+Jakena,Jakena,lame1259,Lamenu-Lewo,,,,,Austronesian,Jakena
+Lepa,Lepa,lame1259,Lamenu-Lewo,,,,,Austronesian,Lepa
+Lopalis,Lopalis,lame1259,Lamenu-Lewo,,,,,Austronesian,Lopalis
+Lopika,Lopika,lame1259,Lamenu-Lewo,,,,,Austronesian,Lopika
+Maparahu,Maparahu,lame1259,Lamenu-Lewo,,,,,Austronesian,Maparahu
+MateWan,MateWan,lame1259,Lamenu-Lewo,,,,,Austronesian,Mate Wan
+Miapika,Miapika,lame1259,Lamenu-Lewo,,,,,Austronesian,Miapika
+Morju,Morju,lame1259,Lamenu-Lewo,,,,,Austronesian,Morju
+Nalema,Nalema,lame1259,Lamenu-Lewo,,,,,Austronesian,Nalema
+Niku,Niku,lame1259,Lamenu-Lewo,,,,,Austronesian,Niku
+Nivenuhe,Nivenuhe,lame1259,Lamenu-Lewo,,,,,Austronesian,Nivenuhe
+Nouvi,Nouvi,lame1259,Lamenu-Lewo,,,,,Austronesian,Nouvi
+Nulnesa,Nulnesa,lame1259,Lamenu-Lewo,,,,,Austronesian,Nulnesa
+Oreao,OreaoBieria,bier1246,Bieria,brj,Papunesia,-16.7867,168.232,Austronesian,Oreao
+RedSton,RedStoneTasiko,tasi1237,Tasiko,,Papunesia,,,Austronesian,Red Stone
+Sara,SaraBieria,bier1246,Bieria,brj,Papunesia,-16.7867,168.232,Austronesian,Sara
+Tamalia,Tamalia,lame1259,Lamenu-Lewo,,,,,Austronesian,Tamalia
+Taolia,Taolia,lame1259,Lamenu-Lewo,,,,,Austronesian,Taolia
+Vilakara,VilakaraTasiko,tasi1237,Tasiko,,Papunesia,,,Austronesian,vilakara
+Votlo,VotloBieria,bier1246,Bieria,brj,Papunesia,-16.7867,168.232,Austronesian,Votlo
+Aneityum,Aneityum,anei1239,Aneityum,aty,Papunesia,-20.1864,169.825,Austronesian,Anejom
+Takuu,Takuu,taku1257,Takuu,nho,Papunesia,-4.773094,157.032085,Austronesian,Takuu
+Hawaiian,Hawaiian,hawa1245,,,,,,,Hawaiian
+Raivavae,Raivavae,raiv1237,,,,,,,Ra'ivavae

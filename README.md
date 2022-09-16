@@ -15,19 +15,13 @@ This dataset is licensed under a CC-BY-4.0 license
 
 ![Glottolog: 100%](https://img.shields.io/badge/Glottolog-100%25-brightgreen.svg "Glottolog: 100%")
 ![Concepticon: 100%](https://img.shields.io/badge/Concepticon-100%25-brightgreen.svg "Concepticon: 100%")
-![Source: 0%](https://img.shields.io/badge/Source-0%25-red.svg "Source: 0%")
+![Source: 100%](https://img.shields.io/badge/Source-100%25-brightgreen.svg "Source: 100%")
 
-- **Varieties:** 58
-- **Concepts:** 40
-- **Lexemes:** 1,345
-- **Sources:** 0
-- **Synonymy:** 1.17
-
-## Possible Improvements:
-
-
-
-- Entries missing sources: 1345/1345 (100.00%)
+- **Varieties:** 53
+- **Concepts:** 30
+- **Lexemes:** 1,090
+- **Sources:** 19
+- **Synonymy:** 1.07
 
 # Contributors
 
@@ -39,6 +33,7 @@ Mary Walworth | @maryewal  | Data collection | Author
 Ezequiel Koile | @LEK85 | Data collection | Author
 Carlos Barrientos Ugarte | @MuffinLinwist | CLDF conversion | Other
 Johann-Mattis List | @LinguList | Maintainer | Other
+
 
 
 
