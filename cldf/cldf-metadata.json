@@ -5,13 +5,14 @@
     "dc:isVersionOf": null,
     "dc:license": "https://creativecommons.org/licenses/by/4.0/",
     "dc:related": null,
+    "dc:source": "sources.bib",
     "dc:title": "Oceanic Numerals",
     "dcat:accessURL": "https://github.com/numeralbank/oceanicnumerals",
     "prov:wasDerivedFrom": [
         {
             "rdf:about": "https://github.com/numeralbank/oceanicnumerals",
             "rdf:type": "prov:Entity",
-            "dc:created": "40844d4",
+            "dc:created": "62132c8",
             "dc:title": "Repository"
         },
         {
