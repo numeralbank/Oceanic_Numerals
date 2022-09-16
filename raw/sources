@@ -171,3 +171,10 @@
 	title	=	{dictionnaire futunien}
 	publisher	=	{nd}
 }
+
+@book{Capell1962,
+	author	=	{Capell, Author}
+	year	=	{1962}
+	title	=	{The Polynesian language of Mae (Emwae), New Hebrides }
+	publisher	=	{Linguistic Society of New Zealand}
+}
