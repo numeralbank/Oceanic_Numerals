@@ -55,7 +55,7 @@ class Dataset(BaseDataset):
         languages = args.writer.add_languages(lookup_factory="NameInSource")
         args.log.info("added languages")
 
-        for row in self.raw_dir.read_csv("OceanicNumerals.csv", dicts=True):
+        for row in self.raw_dir.read_csv("numerals_OceanicTopUP.csv", dicts=True):
             if row["Concept"] and row["Value"]:
                 if row["Language"] not in languages:
                     errors.add(("language", row["Language"]))
