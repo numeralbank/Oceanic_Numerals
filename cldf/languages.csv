@@ -1,8 +1,8 @@
 ID,Name,Glottocode,Glottolog_Name,ISO639P3code,Macroarea,Latitude,Longitude,Family,NameInSource
 TirAt,TiraxAtchin,maee1241,Tirax,mme,Papunesia,-15.9914,167.288,Austronesian,Tirax Atchin
 Bakru,Bakru,maee1241,Tirax,mme,Papunesia,-15.9914,167.288,Austronesian,Bakru
-MalBay,MaluaBay,malu1245,Malua Bay,mll,Papunesia,-15.9813,167.208,Austronesian,Batarxopu Benut
-Lembilmbil,Lembilmbil,malu1245,Malua Bay,mll,Papunesia,-15.9813,167.208,Austronesian,Batarxopu Lembilmbil
+MalBay,MaluaBay,malu1245,Malua-Tepërav,mll,Papunesia,-15.9813,167.208,Austronesian,Batarxopu Benut
+Lembilmbil,Lembilmbil,malu1245,Malua-Tepërav,mll,Papunesia,-15.9813,167.208,Austronesian,Batarxopu Lembilmbil
 SuruRab,SuruRabwanga-Mwerani,suru1259,Suru Rabwanga-Mwerani,,Papunesia,,,Austronesian,Eastern Suru Mwerani_Vanransini
 Markam,Markam,katb1237,Avava,tmb,Papunesia,-16.2701,167.484,Austronesian,Markam
 Mate,LewoMate,lewo1242,Lewo,lww,Papunesia,-16.7612,168.334,Austronesian,Lewo-Mate village
@@ -50,5 +50,5 @@ Vilakara,VilakaraTasiko,tasi1237,Tasiko,,Papunesia,,,Austronesian,vilakara
 Votlo,VotloBieria,bier1246,Bieria,brj,Papunesia,-16.7867,168.232,Austronesian,Votlo
 Aneityum,Aneityum,anei1239,Aneityum,aty,Papunesia,-20.1864,169.825,Austronesian,Anejom
 Takuu,Takuu,taku1257,Takuu,nho,Papunesia,-4.773094,157.032085,Austronesian,Takuu
-Hawaiian,Hawaiian,hawa1245,,,,,,,Hawaiian
-Raivavae,Raivavae,raiv1237,,,,,,,Ra'ivavae
+Hawaiian,Hawaiian,hawa1245,Hawaiian,haw,Papunesia,19.6297,-155.43,Austronesian,Hawaiian
+Raivavae,Raivavae,raiv1237,Raivavae,,Papunesia,,,Austronesian,Ra'ivavae
