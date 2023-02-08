@@ -6,28 +6,14 @@ from pylexibank import Dataset as BaseDataset
 from pylexibank import Language
 
 
-# @attr.s
-# class CustomLexeme(Lexeme):
-#    ConceptInSource = attr.ib(default=None)
-
-
 @attr.s
 class CustomLanguage(Language):
-    # Family = attr.ib(default=None)
     NameInSource = attr.ib(default=None)
-    # Sources = attr.ib(default=None)
-
-
-# @attr.s
-# class CustomConcept(Concept):
-# Number = attr.ib(default=None)
 
 
 class Dataset(BaseDataset):
     dir = pathlib.Path(__file__).parent
     id = "oceanum"
-    # concept_class = CustomConcept
-    # lexeme_class = CustomLexeme
     language_class = CustomLanguage
 
     def cmd_makecldf(self, args):
