@@ -1,14 +1,9 @@
 import pathlib
 
-from pylexibank import Dataset as BaseDataset
-
-from git import Repo, GitCommandError
-from clldutils.misc import slug
-from pathlib import Path
-
-
-from pylexibank import Concept, Language, Lexeme, progressbar
 import attr
+from clldutils.misc import slug
+from pylexibank import Dataset as BaseDataset
+from pylexibank import Language
 
 
 # @attr.s
