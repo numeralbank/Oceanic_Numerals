@@ -15,13 +15,19 @@ This dataset is licensed under a CC-BY-4.0 license
 
 ![Glottolog: 100%](https://img.shields.io/badge/Glottolog-100%25-brightgreen.svg "Glottolog: 100%")
 ![Concepticon: 100%](https://img.shields.io/badge/Concepticon-100%25-brightgreen.svg "Concepticon: 100%")
-![Source: 100%](https://img.shields.io/badge/Source-100%25-brightgreen.svg "Source: 100%")
+![Source: 13%](https://img.shields.io/badge/Source-13%25-red.svg "Source: 13%")
 
 - **Varieties:** 53
 - **Concepts:** 30
 - **Lexemes:** 1,090
-- **Sources:** 19
+- **Sources:** 5
 - **Synonymy:** 1.07
+
+## Possible Improvements:
+
+
+
+- Entries missing sources: 943/1090 (86.51%)
 
 # Contributors
 
@@ -41,4 +47,4 @@ Johann-Mattis List | @LinguList | Maintainer | Other
 
 The following CLDF datasets are available in [cldf](cldf):
 
-- CLDF [Wordlist](https://github.com/cldf/cldf/tree/master/modules/Wordlist) at [cldf\cldf-metadata.json](cldf\cldf-metadata.json)
+- CLDF [Wordlist](https://github.com/cldf/cldf/tree/master/modules/Wordlist) at [cldf/cldf-metadata.json](cldf/cldf-metadata.json)
