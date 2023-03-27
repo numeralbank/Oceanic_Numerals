@@ -130,3 +130,7 @@ dmypy.json
 
 .idea/
 .DS_Store
+raw/barlowpacific*
+raw/vanuatuvoices*
+raw/abvd
+raw/channumerals
