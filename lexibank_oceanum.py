@@ -32,8 +32,8 @@ class Dataset(BaseDataset):
         ).copy(self.raw_dir / "channumerals")
 
     def cmd_makecldf(self, args):
+        glottolog = args.glottolog.api.cached_languoids
         errors = set()
-        concepts = {}
         languages = args.writer.add_languages(lookup_factory="NameInSource")
         args.writer.add_sources()
         datasets = {
@@ -43,16 +43,19 @@ class Dataset(BaseDataset):
             "channumerals": self.raw_dir / "channumerals"
         }
 
-        for concept in self.concepts:
-            idx = concept["NUMBER"] + "_" + slug(concept["GLOSS"])
-            concepts[concept["GLOSS"]] = idx
-            args.writer.add_concept(
-                ID=idx,
-                Name=concept["GLOSS"],
-                Concepticon_ID=concept["CONCEPTICON_ID"],
-                Concepticon_Gloss=concept["CONCEPTICON_GLOSS"],
-            )
+        # For looking up concepts from external datasets:
+        concepts_foreign = args.writer.add_concepts(
+            id_factory=lambda c: c.id.split('-')[-1] + '_' + slug(c.gloss),
+            lookup_factory="Concepticon_ID"
+        )
 
+        # For looking up concepts specifically in Enock's list:
+        concepts = args.writer.add_concepts(
+            id_factory=lambda c: c.id.split('-')[-1] + '_' + slug(c.gloss),
+            lookup_factory="Name"
+        )
+
+        # Add Enock's data from raw/:
         for row in self.raw_dir.read_csv("numerals_OceanicTopUP.csv", dicts=True):
             if row["Concept"] and row["Value"]:
                 if row["Language"] not in languages:
@@ -67,26 +70,41 @@ class Dataset(BaseDataset):
                         Source=row["Source"] if row["Source"] in args.writer.cldf.sources else "",
                     )
 
+        # Aggregate all other datasets:
         for dataset, path in datasets.items():
+            langs = []
             ds = pycldf.Dataset.from_metadata(self.raw_dir / dataset / "cldf-metadata.json")
 
-            for l in ds.objects("LanguageTable"):
+            for language in ds.objects("LanguageTable"):
+                try:
+                    if glottolog["ocea1241"] not in glottolog[language.data["Glottocode"]].ancestors:
+                        continue
+                except KeyError:
+                    args.log.warning(f"{language.data}")
+
                 args.writer.add_language(
-                    ID=f"{dataset}-{l.data['ID']}",
-                    Glottocode=l.data["Glottocode"],
+                    ID=f"{dataset}-{language.data['ID']}",
+                    Glottocode=language.data["Glottocode"],
                 )
 
-            for f in ds.objects("FormTable"):
+                langs.append(f"{dataset}-{language.data['ID']}")
+
+            for form in ds.objects("FormTable"):
+                if form.parameter.cldf.concepticonReference not in concepts_foreign:
+                    continue
+
+                if f"{dataset}-{form.data['Language_ID']}" not in langs:
+                    continue
+
                 try:
                     args.writer.add_forms_from_value(
-                        Value=f.data["Value"],
-                        Language_ID=f"{dataset}-{f.data['Language_ID']}",
-                        Parameter_ID=concepts[f.data["Parameter_ID"]],
+                        Value=form.data["Value"],
+                        Language_ID=f"{dataset}-{form.data['Language_ID']}",
+                        Parameter_ID=concepts_foreign[form.parameter.cldf.concepticonReference],
                         Source=""
                     )
                 except KeyError:
-                    pass
-                    #args.log.warning(f"{f.data['Parameter_ID']} is missing in concepts.")
+                    args.log.warning(f"{form.data['Parameter_ID']} is missing in concepts.")
 
         for k, v in errors:
             print(k, v)
