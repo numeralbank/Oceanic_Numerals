@@ -13,13 +13,13 @@ This dataset is licensed under a CC-BY-4.0 license
 ## Statistics
 
 
-![Glottolog: 94%](https://img.shields.io/badge/Glottolog-94%25-green.svg "Glottolog: 94%")
+![Glottolog: 100%](https://img.shields.io/badge/Glottolog-100%25-brightgreen.svg "Glottolog: 100%")
 ![Concepticon: 100%](https://img.shields.io/badge/Concepticon-100%25-brightgreen.svg "Concepticon: 100%")
 ![Source: 0%](https://img.shields.io/badge/Source-0%25-red.svg "Source: 0%")
 
-- **Varieties:** 2,127
+- **Varieties:** 2,033
 - **Concepts:** 67
-- **Lexemes:** 38,821
+- **Lexemes:** 36,596
 - **Sources:** 5
 - **Synonymy:** 1.07
 
@@ -27,7 +27,7 @@ This dataset is licensed under a CC-BY-4.0 license
 
 
 
-- Entries missing sources: 38674/38821 (99.62%)
+- Entries missing sources: 36449/36596 (99.60%)
 
 # Contributors
 
