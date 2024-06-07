@@ -76,6 +76,9 @@ class Dataset(BaseDataset):
             ds = pycldf.Dataset.from_metadata(self.raw_dir / dataset / "cldf-metadata.json")
 
             for language in ds.objects("LanguageTable"):
+                if not language.data["Glottocode"]:
+                    continue
+
                 try:
                     if glottolog["ocea1241"] not in glottolog[language.data["Glottocode"]].ancestors:
                         continue
