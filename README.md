@@ -27,7 +27,6 @@ This dataset is licensed under a CC-BY-4.0 license
 
 Name | GitHub user | Description | Role |
 --- | --- | --- | --- |
-Tieku Appiah Enock | @EnockAppiahTieku  | Data collection | Author
 Mary Walworth | @maryewal  | Data collection | Author
 Christoph Rzymski | @chrzyki | Data Curation | Author
 Carlos Barrientos Ugarte | @MuffinLinwist | CLDF conversion | Other
